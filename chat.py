@@ -35,7 +35,6 @@ def main():
         reply = response.choices[0].message.content
         print("助手:", reply)
         # TODO: 打印回复
-        print(reply)
         messages.append({"role": "assistant", "content": reply})
 
 
